@@ -35,7 +35,7 @@ public class ProductController {
 				.body(ApiResponse.success(productService.findAll()));
 	}
 
-	@PostMapping
+	@PostMapping("/create")
 	public ResponseEntity<ApiResponse<ProductResponse>> create(@RequestBody ProductCreateRequest request) {
 		return ResponseEntity.status(HttpStatus.OK)
 				.body(ApiResponse.success(productService.create(request)));
